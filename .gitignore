@@ -1,0 +1,11 @@
+# Maven build folder
+target/
+
+# VS Code settings
+.vscode/
+
+# Config file with credentials
+src/main/resources/config.properties
+
+# Reports folder
+reports/
