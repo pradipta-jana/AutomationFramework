@@ -24,4 +24,9 @@ public class ConfigManager {
                 ConfigReader.getProperty("maximize.window"));
     }
 
+    public static long getExplicitWait() {
+         return Long.parseLong(
+                ConfigReader.getProperty("explicit.wait"));
+}
+
 }

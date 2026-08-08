@@ -1,0 +1,44 @@
+2026-08-09 00:44:24 INFO  BaseTest - Starting login test
+2026-08-09 00:59:33 INFO  DriverFactory - Initializing browser
+2026-08-09 00:59:36 INFO  BaseTest - Starting login test
+2026-08-09 00:59:44 INFO  BaseTest - Closing browser
+2026-08-09 01:05:17 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-09 01:05:17 INFO  DriverFactory - Initializing browser : chrome
+2026-08-09 01:05:23 INFO  BaseTest - Starting login test
+2026-08-09 01:05:27 INFO  BaseTest - Closing browser
+2026-08-09 01:09:13 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-09 01:09:13 INFO  DriverFactory - Initializing browser : chrome
+2026-08-09 01:09:24 INFO  BaseTest - Closing browser
+2026-08-09 01:12:14 INFO  DriverFactory - Initializing browser : chrome
+2026-08-09 01:12:16 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-09 01:12:24 INFO  BaseTest - Closing browser
+2026-08-09 01:19:19 INFO  DriverFactory - Initializing browser : chrome
+2026-08-09 01:19:24 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-09 01:19:34 INFO  BaseTest - Closing browser
+2026-08-09 01:19:56 INFO  DriverFactory - Initializing browser : chrome
+2026-08-09 01:19:58 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-09 01:20:13 INFO  BaseTest - Closing browser
+2026-08-09 01:45:47 INFO  DriverFactory - Initializing browser : chrome
+2026-08-09 01:45:49 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-09 01:45:57 INFO  BaseTest - Closing browser
+2026-08-09 01:47:17 INFO  DriverFactory - Initializing browser : chrome
+2026-08-09 01:47:19 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-09 01:47:27 INFO  BaseTest - Closing browser
+2026-08-09 02:04:32 INFO  DriverFactory - Initializing browser : chrome
+2026-08-09 02:04:35 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-09 02:04:43 INFO  BaseTest - Closing browser
+2026-08-09 02:15:13 INFO  DriverFactory - Initializing browser : chrome
+2026-08-09 02:15:15 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-09 02:15:25 INFO  BaseTest - Closing browser
+2026-08-09 02:17:50 INFO  DriverFactory - Initializing browser : chrome
+2026-08-09 02:17:53 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-09 02:18:00 INFO  BaseTest - Closing browser
+2026-08-09 02:26:13 INFO  DriverFactory - Initializing browser : chrome
+2026-08-09 02:26:16 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-09 02:26:23 INFO  BaseTest - Closing browser
+2026-08-09 02:29:44 INFO  DriverFactory - Initializing browser : chrome
+2026-08-09 02:29:46 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-09 02:29:53 INFO  BaseTest - Closing browser
+2026-08-09 02:35:02 INFO  DriverFactory - Initializing browser : chrome
+2026-08-09 02:35:05 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-09 02:35:13 INFO  BaseTest - Closing browser

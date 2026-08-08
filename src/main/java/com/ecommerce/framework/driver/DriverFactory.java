@@ -2,34 +2,39 @@ package com.ecommerce.framework.driver;
 
 import com.ecommerce.framework.config.ConfigManager;
 import io.github.bonigarcia.wdm.WebDriverManager;
+
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
 
 public class DriverFactory {
+    private static final Logger logger = LogManager.getLogger(DriverFactory.class);
      public static WebDriver initializeDriver() {
-
+           
         WebDriver driver = null;
-    String browser = ConfigManager.getBrowser();
+        String browser = ConfigManager.getBrowser();
 
-    switch (browser.toLowerCase()) {
+        switch (browser.toLowerCase()) {
 
-    case "chrome":
-        ChromeOptions options = new ChromeOptions();
+        case "chrome":
+            logger.info("Initializing browser : " + ConfigManager.getBrowser());
+            ChromeOptions options = new ChromeOptions();
         if (ConfigManager.isIncognito()) {
-    options.addArguments("--incognito");
+            options.addArguments("--incognito");
         }
 
         if (ConfigManager.isHeadless()) {
-    options.addArguments("--headless=new");
+            options.addArguments("--headless=new");
         }
 
-    WebDriverManager.chromedriver().setup();
+        WebDriverManager.chromedriver().setup();
 
-    driver = new ChromeDriver(options);
+        driver = new ChromeDriver(options);
 
          if (ConfigManager.isMaximize()) {
-    driver.manage().window().maximize();
+        driver.manage().window().maximize();
         }
     
         break;

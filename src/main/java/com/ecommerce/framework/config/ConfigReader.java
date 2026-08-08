@@ -11,7 +11,7 @@ public class ConfigReader {
 
         try (InputStream inputStream = ConfigReader.class
                 .getClassLoader()
-                .getResourceAsStream("config/framework.properties")) {
+                .getResourceAsStream("framework.properties")) {
 
             if (inputStream == null) {
                 throw new RuntimeException("framework.properties file not found.");
