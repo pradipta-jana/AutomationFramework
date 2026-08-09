@@ -45,6 +45,9 @@
         <!-- Apache Commons IO -->
         <commonsio.version>2.16.1</commonsio.version>
 
+        <!-- Apache POI -->
+        <poi.version>5.4.1</poi.version>
+
         <!-- Maven Plugins -->
         <maven.compiler.plugin.version>3.13.0</maven.compiler.plugin.version>
         <maven.surefire.plugin.version>3.3.0</maven.surefire.plugin.version>
@@ -105,6 +108,13 @@
             <groupId>commons-io</groupId>
             <artifactId>commons-io</artifactId>
             <version>${commonsio.version}</version>
+        </dependency>
+
+        <!-- Apache POI -->
+        <dependency>
+            <groupId>org.apache.poi</groupId>
+            <artifactId>poi-ooxml</artifactId>
+            <version>${poi.version}</version>
         </dependency>
 
     </dependencies>
