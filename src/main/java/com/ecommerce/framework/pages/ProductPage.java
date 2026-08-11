@@ -1,8 +1,9 @@
 package com.ecommerce.framework.pages;
 
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
-import org.testng.Assert;
 
 public class ProductPage extends BasePage {
    
@@ -17,26 +18,43 @@ public class ProductPage extends BasePage {
     private By productPrice = By.xpath("//div[@class='product-information']//span[contains(text(),'Rs.')]");
     private By productQuantityInput = By.xpath("//input[@id='quantity']");
     private By addToCartButton = By.xpath("//button[contains(.,'Add to cart')]");
+    private By continueShoppingButton = By.xpath("//button[contains(.,'Continue Shopping')]");
 
-     public boolean searchProduct(String productName){
 
+    protected Logger logger = LogManager.getLogger(ProductPage.class);
+    
+     public void searchProduct(String productName){
         seleniumUtils.sendKeys(searchInput, productName);
-        seleniumUtils.click(searchButton);
-        By searchResults = By.xpath("(//div[@class='productinfo text-center']/p)[1]");
+        seleniumUtils.click(searchButton);  
+        logger.info("Product search for: " + productName);     
+    }
 
-        Assert.assertTrue(seleniumUtils.isDisplayed(searchResults),"Search result is not displayed");
-        Assert.assertTrue(driver.findElement(searchResults).getText().contains(productName),"Product was not found");
-        
+    public boolean isProductDisplayed() {
+         return seleniumUtils.isDisplayed(viewProduct);
+    }
+
+    public void viewProduct() {
         seleniumUtils.click(viewProduct);
-        return true;
-        
+        logger.info("Viewing product details");
     }
 
-    public void addProductToCart(int productQuantity) {
+    public double getProductPrice() {
         String displayedPrice = seleniumUtils.getText(productPrice);
-        seleniumUtils.sendKeys(productQuantityInput, String.valueOf(productQuantity));
-        seleniumUtils.click(addToCartButton);
-        System.out.println("Product added to cart with quantity: " + productQuantity + " and price: " + displayedPrice);
+        double price = Double.parseDouble(displayedPrice.replace("Rs. ", "").trim());
+        logger.info("Product price retrieved: " + price);
+        return price;
     }
+
+    public void setQuantity(int quantity) {
+        seleniumUtils.sendKeys(productQuantityInput, String.valueOf(quantity));
+        logger.info("Setting product quantity to: " + quantity);
+    }
+
+    public void addProductToCart() {
+        seleniumUtils.click(addToCartButton);
+        logger.info("Adding product to cart");
+        seleniumUtils.click(continueShoppingButton);
+    }
+
 
 }

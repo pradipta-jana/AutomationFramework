@@ -41,4 +41,22 @@ public class ExcelUtil {
 
         return null;
     }
+
+   public static int getRowCount(String sheetName) {
+
+    String filePath = "src/test/resources/TestData/TestData.xlsx";
+
+    try (
+        FileInputStream fileInputStream = new FileInputStream(filePath);
+        Workbook workbook = new XSSFWorkbook(fileInputStream)
+    ) {
+
+        Sheet sheet = workbook.getSheet(sheetName);
+
+        return sheet.getLastRowNum();
+
+    } catch (IOException e) {
+        throw new RuntimeException("Unable to read Excel data", e);
+    }
+    }
 }

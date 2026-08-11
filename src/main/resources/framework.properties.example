@@ -1,0 +1,50 @@
+#########################################
+# Browser Configuration
+#########################################
+
+browser=chrome
+headless=false
+maximize.window=true
+incognito=true
+
+#########################################
+# Application Configuration
+#########################################
+
+base.url=https://automationexercise.com
+
+#########################################
+# Wait Configuration
+#########################################
+username=Your username
+password=Your password
+
+#########################################
+# Sample Cards for Payment
+#########################################
+
+sample.card.name= Name on Card
+sample.card.number=4111111111111111
+sample.card.cvc=123
+sample.card.expiry.month=05
+sample.card.expiry.year=2025
+
+#########################################
+# Wait Configuration
+#########################################
+
+implicit.wait=10
+explicit.wait=20
+page.load.timeout=30
+
+#########################################
+# Screenshot Configuration
+#########################################
+
+screenshot.on.failure=true
+
+#########################################
+# Execution Configuration
+#########################################
+
+environment=QA

@@ -1,11 +1,15 @@
 package com.ecommerce.framework.utils;
 
+
+
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
+
+
 import java.time.Duration;
 import java.util.List;
 
@@ -54,13 +58,14 @@ public class SeleniumUtils {
 
          //sendKeys method to send text to an input field
          public void sendKeys(By locator, String text) {
-            closeAdIfPresent();
+           
             WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(ConfigManager.getExplicitWait()));
             wait.until(ExpectedConditions.visibilityOfElementLocated(locator));
             driver.findElement(locator).clear();
             driver.findElement(locator).sendKeys(text);
          }
 
+         
          //Close ad popup if present
          public void closeAdIfPresent() {
              List<WebElement> iframes = driver.findElements(By.tagName("iframe"));

@@ -129,3 +129,179 @@
 2026-08-10 02:57:22 INFO  DriverFactory - Initializing browser : chrome
 2026-08-10 02:57:24 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
 2026-08-10 02:57:46 INFO  BaseTest - Closing browser
+2026-08-10 12:49:36 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 12:49:40 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 12:50:20 INFO  BaseTest - Closing browser
+2026-08-10 14:13:09 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 14:13:13 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 14:13:39 INFO  BaseTest - Closing browser
+2026-08-10 14:14:45 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 14:14:47 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 14:15:28 INFO  BaseTest - Closing browser
+2026-08-10 15:59:54 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 15:59:58 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 16:00:37 INFO  BaseTest - Closing browser
+2026-08-10 16:03:37 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 16:03:39 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 16:04:17 INFO  BaseTest - Closing browser
+2026-08-10 16:05:35 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 16:05:37 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 16:06:18 INFO  BaseTest - Closing browser
+2026-08-10 16:07:17 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 16:07:19 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 16:07:38 INFO  BaseTest - Closing browser
+2026-08-10 16:07:46 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 16:07:48 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 16:08:30 INFO  BaseTest - Closing browser
+2026-08-10 16:27:34 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 16:27:36 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 16:27:56 INFO  BaseTest - Closing browser
+2026-08-10 16:28:04 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 16:28:06 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 16:28:51 INFO  BaseTest - Closing browser
+2026-08-10 16:30:31 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 16:30:33 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 16:30:57 INFO  BaseTest - Closing browser
+2026-08-10 16:31:14 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 16:31:16 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 16:31:52 INFO  BaseTest - Closing browser
+2026-08-10 16:32:49 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 16:32:51 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 16:33:15 INFO  BaseTest - Closing browser
+2026-08-10 16:34:56 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 16:34:57 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 16:35:35 INFO  BaseTest - Closing browser
+2026-08-10 16:35:47 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 16:35:49 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 16:36:38 INFO  BaseTest - Closing browser
+2026-08-10 16:37:11 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 16:37:12 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 16:37:31 INFO  BaseTest - Closing browser
+2026-08-10 16:37:55 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 16:37:57 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 16:38:36 INFO  BaseTest - Closing browser
+2026-08-10 17:31:56 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 17:31:59 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 17:32:35 INFO  BaseTest - Closing browser
+2026-08-10 17:33:27 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 17:33:29 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 17:34:07 INFO  BaseTest - Closing browser
+2026-08-10 17:37:19 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 17:37:20 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 17:38:07 INFO  BaseTest - Closing browser
+2026-08-10 17:41:56 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 17:41:57 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 17:42:37 INFO  BaseTest - Closing browser
+2026-08-10 17:45:05 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 17:45:07 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 17:45:53 INFO  BaseTest - Closing browser
+2026-08-10 20:39:17 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 20:39:21 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 20:40:05 INFO  BaseTest - Closing browser
+2026-08-10 20:41:14 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 20:41:17 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 20:41:51 INFO  BaseTest - Closing browser
+2026-08-10 20:47:13 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 20:47:15 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 20:47:35 INFO  BaseTest - Closing browser
+2026-08-10 20:48:03 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 20:48:05 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 20:49:01 INFO  BaseTest - Closing browser
+2026-08-10 20:50:28 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 20:50:30 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 20:51:46 INFO  BaseTest - Closing browser
+2026-08-10 20:53:15 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 20:53:18 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 20:54:22 INFO  BaseTest - Closing browser
+2026-08-10 21:00:26 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 21:00:29 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 21:01:30 INFO  BaseTest - Closing browser
+2026-08-10 21:03:46 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 21:03:49 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 21:05:28 INFO  BaseTest - Closing browser
+2026-08-10 21:12:22 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 21:12:26 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 21:13:29 INFO  BaseTest - Closing browser
+2026-08-10 21:18:05 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 21:18:07 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 21:19:05 INFO  BaseTest - Closing browser
+2026-08-10 21:20:37 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 21:20:40 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 21:21:39 INFO  BaseTest - Closing browser
+2026-08-10 21:24:21 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 21:24:24 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 21:25:27 INFO  BaseTest - Closing browser
+2026-08-10 21:25:52 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 21:25:54 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 21:26:57 INFO  BaseTest - Closing browser
+2026-08-10 22:18:22 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 22:18:28 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 22:19:16 INFO  BaseTest - Closing browser
+2026-08-10 22:24:30 INFO  DriverFactory - Initializing browser : chrome
+2026-08-10 22:24:32 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-10 22:27:44 INFO  BaseTest - Closing browser
+2026-08-11 01:02:21 INFO  DriverFactory - Initializing browser : chrome
+2026-08-11 01:02:34 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-11 01:02:40 INFO  HomePage - Navigating to Signup/Login page
+2026-08-11 01:02:53 INFO  LoginPage - Login submitted
+2026-08-11 01:03:02 INFO  CartPage - Navigating to Cart page
+2026-08-11 01:03:02 INFO  CartPage - Clearing existing cart item
+2026-08-11 01:03:04 INFO  LoggedInPage - Navigating to Products page
+2026-08-11 01:03:15 INFO  ProductPage - Product search for: Blue Top
+2026-08-11 01:03:18 INFO  ProductPage - Viewing product details
+2026-08-11 01:03:18 INFO  ProductPage - Setting product quantity to: 2
+2026-08-11 01:03:19 INFO  ProductPage - Adding product to cart
+2026-08-11 01:03:22 INFO  LoggedInPage - Navigating to Products page
+2026-08-11 01:03:24 INFO  ProductPage - Product search for: Men Tshirt
+2026-08-11 01:03:26 INFO  ProductPage - Viewing product details
+2026-08-11 01:03:26 INFO  ProductPage - Setting product quantity to: 3
+2026-08-11 01:03:27 INFO  ProductPage - Adding product to cart
+2026-08-11 01:03:30 INFO  CartPage - Navigating to Cart page
+2026-08-11 01:03:32 INFO  CartPage - Proceeding to checkout
+2026-08-11 01:03:33 INFO  CartPage - Cart total amount: 2200.0
+2026-08-11 01:03:35 INFO  CartPage - Placing order
+2026-08-11 01:03:35 INFO  PaymentPage - Entering payment details
+2026-08-11 01:03:36 INFO  PaymentPage - Submitting payment and confirming order
+2026-08-11 01:03:40 INFO  LoggedInPage - Logging out user
+2026-08-11 01:03:40 INFO  BaseTest - Closing browser
+2026-08-11 01:59:30 INFO  DriverFactory - Initializing browser : chrome
+2026-08-11 01:59:34 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-11 01:59:40 INFO  BaseTest - Closing browser
+2026-08-11 02:00:05 INFO  DriverFactory - Initializing browser : chrome
+2026-08-11 02:00:08 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-11 02:00:16 INFO  HomePage - Navigating to Signup/Login page
+2026-08-11 02:00:22 INFO  LoginPage - Login submitted
+2026-08-11 02:00:24 INFO  BaseTest - Closing browser
+2026-08-11 02:04:42 INFO  DriverFactory - Initializing browser : chrome
+2026-08-11 02:04:45 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-11 02:04:50 INFO  HomePage - Navigating to Signup/Login page
+2026-08-11 02:04:55 INFO  LoginPage - Login submitted
+2026-08-11 02:05:00 INFO  CartPage - Navigating to Cart page
+2026-08-11 02:05:00 INFO  CartPage - Clearing existing cart item
+2026-08-11 02:05:00 INFO  BaseTest - Closing browser
+2026-08-11 02:09:22 INFO  DriverFactory - Initializing browser : chrome
+2026-08-11 02:09:24 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-08-11 02:09:31 INFO  HomePage - Navigating to Signup/Login page
+2026-08-11 02:09:35 INFO  LoginPage - Login submitted
+2026-08-11 02:09:41 INFO  CartPage - Navigating to Cart page
+2026-08-11 02:09:41 INFO  CartPage - Clearing existing cart item
+2026-08-11 02:09:42 INFO  LoggedInPage - Navigating to Products page
+2026-08-11 02:09:49 INFO  ProductPage - Product search for: Blue Top
+2026-08-11 02:09:52 INFO  ProductPage - Viewing product details
+2026-08-11 02:09:52 INFO  ProductPage - Product price retrieved: 500.0
+2026-08-11 02:09:52 INFO  ProductPage - Setting product quantity to: 2
+2026-08-11 02:09:52 INFO  ProductPage - Adding product to cart
+2026-08-11 02:09:56 INFO  LoggedInPage - Navigating to Products page
+2026-08-11 02:09:58 INFO  ProductPage - Product search for: Men Tshirt
+2026-08-11 02:10:01 INFO  ProductPage - Viewing product details
+2026-08-11 02:10:01 INFO  ProductPage - Product price retrieved: 400.0
+2026-08-11 02:10:01 INFO  ProductPage - Setting product quantity to: 3
+2026-08-11 02:10:01 INFO  ProductPage - Adding product to cart
+2026-08-11 02:10:04 INFO  CartPage - Navigating to Cart page
+2026-08-11 02:10:06 INFO  CartPage - Proceeding to checkout
+2026-08-11 02:10:06 INFO  CartPage - Cart total amount: 2200.0
+2026-08-11 02:10:08 INFO  CartPage - Placing order
+2026-08-11 02:10:08 INFO  PaymentPage - Entering payment details
+2026-08-11 02:10:12 INFO  PaymentPage - Submitting payment and confirming order
+2026-08-11 02:10:13 INFO  LoggedInPage - Logging out user
+2026-08-11 02:10:13 INFO  BaseTest - Closing browser
