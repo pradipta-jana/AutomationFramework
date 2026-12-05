@@ -7,8 +7,8 @@ target/
 # Config file with credentials
 src/main/resources/framework.properties
 
-# Reports folder
-reports/
+# Generated reports folder
+/reports/
 
 # Runtime generated files
 logs/

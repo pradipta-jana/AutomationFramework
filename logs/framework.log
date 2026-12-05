@@ -305,3 +305,17 @@
 2026-08-11 02:10:12 INFO  PaymentPage - Submitting payment and confirming order
 2026-08-11 02:10:13 INFO  LoggedInPage - Logging out user
 2026-08-11 02:10:13 INFO  BaseTest - Closing browser
+2026-11-02 00:25:23 INFO  DriverFactory - Initializing browser : chrome
+2026-11-02 00:25:24 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-11-02 00:26:07 INFO  HomePage - Navigating to Signup/Login page
+2026-11-02 00:26:24 INFO  LoginPage - Login submitted
+2026-11-02 00:26:40 INFO  BaseTest - Closing browser
+2026-11-27 20:41:52 INFO  DriverFactory - Initializing browser : chrome
+2026-11-27 20:42:29 INFO  BaseTest - Navigating to base URL: https://automationexercise.com
+2026-11-27 20:42:36 INFO  HomePage - Navigating to Signup/Login page
+2026-11-27 20:42:40 INFO  LoginPage - Login submitted
+2026-11-27 20:42:47 INFO  CartPage - Navigating to Cart page
+2026-11-27 20:42:47 INFO  CartPage - Clearing existing cart item
+2026-11-27 20:42:50 INFO  LoggedInPage - Navigating to Products page
+2026-11-27 20:42:52 INFO  ProductPage - Product search for: Blue Top
+2026-11-27 20:42:53 INFO  BaseTest - Closing browser
